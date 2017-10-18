@@ -1,5 +1,3 @@
-# Issues Authenticator
-
 ## Artefatos
 
 **[Lista de Requisitos](https://github.com/ESEGroup/IssuesAuthenticatorCascavel/blob/master/artefatos/Lista%20de%20Requisitos%20-%20Issues%20Authenticator.pdf)**
