@@ -1,3 +1,7 @@
+**[React](https://github.com/facebook/react/)**: biblioteca de JavaScript para construção de interfaces interativas.
+
+**[React Native](https://github.com/facebook/react-native)**: framework para construção de aplicações mobile nativas utilizando JavaScript e React.
+
 **[Redux](https://github.com/reactjs/redux)**: responsável por controlar a máquina de estados referente ao fluxo de dados da aplicação. Como muitas das interações no aplicativo são através de “formulários”, se torna uma dependência importante para lidar com o caráter reativo do React e ter acesso ao estado total da aplicação em qualquer componente.
 
 **[React Redux](https://github.com/reactjs/react-redux)**: utilizada para integrar a máquina de estados do fluxo de dados com a aplicação React.
