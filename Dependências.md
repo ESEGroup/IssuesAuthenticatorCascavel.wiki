@@ -1,20 +1,20 @@
-**Redux**: responsável por controlar a máquina de estados referente ao fluxo de dados da aplicação. Como muitas das interações no aplicativo são através de “formulários”, se torna uma dependência importante para lidar com o caráter reativo do React.
+**[Redux](https://github.com/reactjs/redux)**: responsável por controlar a máquina de estados referente ao fluxo de dados da aplicação. Como muitas das interações no aplicativo são através de “formulários”, se torna uma dependência importante para lidar com o caráter reativo do React e ter acesso ao estado total da aplicação em qualquer componente.
 
-**React Redux**: para integrar a máquina de estados do fluxo de dados com a aplicação React.
+**[React Redux](https://github.com/reactjs/react-redux)**: utilizada para integrar a máquina de estados do fluxo de dados com a aplicação React.
 
-**Redux Thunk**: middleware que facilita a interação entre as requisições assíncronas e a máquina de estados do fluxo de dados.
+**[Redux Thunk](https://github.com/gaearon/redux-thunk)**: middleware que facilita a interação entre as requisições assíncronas e a máquina de estados do fluxo de dados.
 
-**React Navigation**: responsável por controlar a máquina de estados referente à navegação entre as telas do aplicativo.
+**[React Navigation](https://github.com/react-community/react-navigation)**: responsável por controlar a máquina de estados referente à navegação entre as telas do aplicativo.
 
-**React Native Android Location**: módulo para acesso à geolocalização do usuário.
+**[React Native Android Location](https://github.com/syarul/react-native-android-location)**: módulo para acesso à geolocalização do usuário.
 
-**React Native Android Wifi**: módulo para acesso aos dados de WiFi do usuário.
+**[React Native Android Wifi](https://github.com/devstepbcn/react-native-android-wifi)**: módulo para acesso aos dados de WiFi do usuário.
 
-**React Native Background Task**: módulo para registro de tarefas que rodam no plano de fundo do dispositivo.
+**[React Native Background Task](https://github.com/jamesisaac/react-native-background-task)**: módulo para registro de tarefas que rodam no plano de fundo do dispositivo.
 
-**React Native Settings**: para ter acesso a configurações do aparelho do usuário. Especificamente utilizado para determinar se a localização do usuário está ativada ou não.
+**[React Native Settings](https://github.com/rmrs/react-native-settings)**: utilizada para ter acesso a configurações do aparelho do usuário. Especificamente utilizado para determinar se a localização do usuário está ativada ou não.
 
-**Geodist**: para calcular a distância entre dois pontos no espaço a partir de latitude e
+**[Geodist](https://github.com/cmoncrief/geodist)**: utilizada para calcular a distância entre dois pontos no espaço a partir de latitude e
 longitude.
 
-**Validator**: para fazer a validação de emails.
+**[Validator](https://github.com/chriso/validator.js)**: utilizada para fazer a validação de emails.
