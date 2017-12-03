@@ -1,3 +1,5 @@
+
+
 ##  Requisitos não tratados
 * **RF07** - O sistema deve receber notificações enviadas pelo Issues Monitoring:
 * **RF08** - O sistema deve exibir as mensagens previamente recebidas do Issues Monitoring:
@@ -15,3 +17,5 @@
 
 * **RNF04** - O sistema deve identificar em até um minuto a entrada ou saída do usuário do laboratório:
 > Por restrições do sistema operacional o requisito não pode ser implementado com uma periodicidade tão baixa para a identificação de entrada e saída. A implementação atual funciona com uma periodicidade média de 15 minutos.
+
+**A lista completa de requisitos pode ser acessada na página de [artefatos](https://github.com/ESEGroup/IssuesAuthenticatorCascavel/wiki/Artefatos)**
