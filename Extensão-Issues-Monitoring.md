@@ -1,4 +1,7 @@
 ## Extensões
+
+O código da versão extendida do sistema pode ser encontrado no **[Repositório Issues Monitoring](https://github.com/pedrorv/IssuesMonitoring/tree/cascavel)**.
+
 ### Banco de Dados:
 Foram realizadas extensões nas tabelas do banco de dados a fim de adicionar informações relevantes para o desenvolvimento do aplicativo. Atributos como ssid, latitude e longitude foram adicionados tanto no banco quanto no modelo. Analogamente, os atributos temperatura e umidade referentes às preferências do usuário do laboratório também foram inseridos.
 >              Lab                          User_Lab
@@ -29,3 +32,5 @@ Para possibilitar a comunicação entre o servidor do Issues Monitoring e o apli
 `@app.route('/registrar_saida_authenticator', methods=["POST"])`
 
 `@app.route('/atualizar_preferencias_authenticator', methods=["POST"])`
+
+***
