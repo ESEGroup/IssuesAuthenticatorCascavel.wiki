@@ -3,7 +3,7 @@
 ##  Requisitos não tratados
 * **RF07** - O sistema deve receber notificações enviadas pelo Issues Monitoring:
 * **RF08** - O sistema deve exibir as mensagens previamente recebidas do Issues Monitoring:
-* **RNF03** - O sistema deve ser capaz de capturar a intensidade do sinal de WiFi dos laboratórios.
+* **RNF03** - O sistema deve se comunicar por um WebSocket com o Issues Monitoring para receber as mensagens de alerta quando o usuário estiver presente no laboratório.
 * **RFIM01** - O Issues Monitoring deve enviar as suas mensagens de alerta dos laboratórios para as cópias do Issues Authenticator dos usuários presentes no laboratório e dos responsáveis pelo laboratório.
 * **RNFIM02** - O Issues Monitoring deve se comunicar por um WebSocket com o Issues Authenticator para enviar as mensagens de alerta dos laboratórios.
 
