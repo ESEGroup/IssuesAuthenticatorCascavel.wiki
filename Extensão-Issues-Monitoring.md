@@ -7,7 +7,7 @@ Foram realizadas extensões nas tabelas do banco de dados a fim de adicionar inf
 >              Lab                          User_Lab
 >              ssid CHAR(255) NOT NULL      temp_min FLOAT NOT NULL  
 >              latitude FLOAT NOT NULL      temp_max FLOAT NOT NULL 
->              longitude FLOAT NOT NULL)    umid_min FLOAT NOT NULL
+>              longitude FLOAT NOT NULL     umid_min FLOAT NOT NULL
 >                                           umid_max FLOAT NOT NULL
 
 * **Scripts modificados:** create_db.py; laboratorio.py; usuario_lab.py;
