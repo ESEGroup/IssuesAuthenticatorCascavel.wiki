@@ -5,10 +5,11 @@ O código da versão extendida do sistema pode ser encontrado no **[Repositório
 ### Banco de Dados:
 Foram realizadas extensões nas tabelas do banco de dados a fim de adicionar informações relevantes para o desenvolvimento do aplicativo. Atributos como ssid, latitude e longitude foram adicionados tanto no banco quanto no modelo. Analogamente, os atributos temperatura e umidade referentes às preferências do usuário do laboratório também foram inseridos.
 >              Lab                          User_Lab
->              temp_min FLOAT NOT NULL      ssid CHAR(255) NOT NULL
->              temp_max FLOAT NOT NULL      latitude FLOAT NOT NULL
->              umid_min FLOAT NOT NULL      longitude FLOAT NOT NULL)
->              umid_max FLOAT NOT NULL
+>              ssid CHAR(255) NOT NULL      temp_min FLOAT NOT NULL  
+>              latitude FLOAT NOT NULL      temp_max FLOAT NOT NULL 
+>              longitude FLOAT NOT NULL)    umid_min FLOAT NOT NULL
+>                                           umid_max FLOAT NOT NULL
+
 * **Scripts modificados:** create_db.py; laboratorio.py; usuario_lab.py;
 
 ***
